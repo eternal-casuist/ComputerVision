@@ -1,4 +1,4 @@
-# Hand-Tracking-Using-Opencv
+# AI Hand Tracking using Computer Vision
 
 ## About The Project
 
